@@ -36,7 +36,7 @@ function win() {
 function mid() {
     alert("mid")
     let mid = document.getElementById("choice").value
-    if (win === "Anton") {
+    if (mid === "Anton") {
         APoints += 1;
     }
     if (mid === "Johanna") {
